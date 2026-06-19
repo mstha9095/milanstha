@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>HTML Demo — Registration Form</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--white:#fff;--bg:#f7f6f3;--ink:#111110;--ink2:#3d3c39;--muted:#8a8880;--rule:#e4e2dd;--accent:#d97706;--ff-d:'DM Serif Display',serif;--ff-b:'Inter',sans-serif}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:var(--ff-b);background:var(--bg);color:var(--ink);min-height:100vh}
+    header{background:var(--white);border-bottom:1px solid var(--rule);padding:0 5vw;height:56px;display:flex;align-items:center;gap:16px;position:sticky;top:0}
+    .h-brand{font-family:var(--ff-d);font-size:1rem;color:var(--ink)}
+    .h-tag{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);background:rgba(217,119,6,.1);padding:3px 9px;border-radius:4px}
+    .back{margin-left:auto;font-size:.82rem;font-weight:500;color:var(--muted);border:1px solid var(--rule);padding:6px 14px;border-radius:6px;text-decoration:none;background:var(--white);transition:color .2s,border-color .2s}
+    .back:hover{color:var(--ink);border-color:var(--ink2)}
+    main{max-width:540px;margin:52px auto;padding:0 20px 80px}
+    h1{font-family:var(--ff-d);font-size:2rem;letter-spacing:-.02em;color:var(--ink);margin-bottom:6px}
+    .page-sub{font-size:.88rem;font-weight:300;color:var(--muted);margin-bottom:36px;line-height:1.65}
+    .form-box{background:var(--white);border:1px solid var(--rule);border-radius:12px;padding:32px;border-left:3px solid var(--accent)}
+    fieldset{border:none;margin-bottom:24px}
+    legend{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--rule);display:block;width:100%}
+    label{display:block;font-size:.82rem;font-weight:500;color:var(--ink2);margin-bottom:5px;margin-top:14px}
+    label:first-of-type{margin-top:0}
+    input,select,textarea{width:100%;padding:10px 12px;background:var(--bg);border:1px solid var(--rule);border-radius:7px;font-size:.9rem;font-family:var(--ff-b);color:var(--ink);transition:border-color .2s,box-shadow .2s,background .2s}
+    input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);background:var(--white);box-shadow:0 0 0 3px rgba(217,119,6,.1)}
+    input::placeholder,textarea::placeholder{color:var(--muted)}
+    .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .radio-g{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+    .radio-g label{display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;padding:7px 12px;border:1px solid var(--rule);border-radius:7px;font-size:.84rem;font-weight:normal;background:var(--bg);transition:border-color .2s,background .2s}
+    .radio-g label:hover{border-color:var(--accent);background:rgba(217,119,6,.05)}
+    .radio-g input{width:auto;accent-color:var(--accent)}
+    textarea{resize:vertical;min-height:80px}
+    .submit-btn{width:100%;padding:13px;background:var(--ink);color:var(--white);border:none;border-radius:7px;font-size:.95rem;font-weight:600;font-family:var(--ff-b);cursor:pointer;margin-top:8px;transition:background .2s,transform .25s}
+    .submit-btn:hover{background:#2d2c2a;transform:translateY(-1px)}
+    .note{font-size:.75rem;color:var(--muted);text-align:center;margin-top:10px}
+    footer{text-align:center;padding:20px;font-size:.78rem;color:var(--muted);border-top:1px solid var(--rule)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="h-brand">HTML Demo</div>
+    <span class="h-tag">HTML5</span>
+    <a href="../../index.html" class="back">&larr; Portfolio</a>
+  </header>
+  <main>
+    <h1>Registration Form</h1>
+    <p class="page-sub">Demonstrating semantic HTML5 form structure with fieldsets, proper labelling, and built-in browser validation.</p>
+    <div class="form-box">
+      <form action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Personal details</legend>
+          <div class="row2">
+            <div>
+              <label for="fname">First name *</label>
+              <input type="text" id="fname" name="first_name" placeholder="Alex" required autocomplete="given-name"/>
+            </div>
+            <div>
+              <label for="lname">Last name *</label>
+              <input type="text" id="lname" name="last_name" placeholder="Smith" required autocomplete="family-name"/>
+            </div>
+          </div>
+          <label for="dob">Date of birth *</label>
+          <input type="date" id="dob" name="dob" required/>
+          <label>Gender</label>
+          <div class="radio-g" role="group" aria-label="Gender">
+            <label><input type="radio" name="gender" value="male"/> Male</label>
+            <label><input type="radio" name="gender" value="female"/> Female</label>
+            <label><input type="radio" name="gender" value="other"/> Prefer not to say</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Account details</legend>
+          <label for="email">Email address *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email"/>
+          <label for="password">Password *</label>
+          <input type="password" id="password" name="password" minlength="8" placeholder="Min. 8 characters" required autocomplete="new-password"/>
+          <label for="course">Course</label>
+          <select id="course" name="course">
+            <option value="">— Select your course —</option>
+            <option value="cs">Computer Science</option>
+            <option value="it">Information Technology</option>
+            <option value="se">Software Engineering</option>
+            <option value="other">Other</option>
+          </select>
+        </fieldset>
+        <fieldset>
+          <legend>Additional info</legend>
+          <label for="bio">Short bio</label>
+          <textarea id="bio" name="bio" placeholder="Tell us a little about yourself…"></textarea>
+        </fieldset>
+        <button type="submit" class="submit-btn">Create account</button>
+        <p class="note">Fields marked * are required.</p>
+      </form>
+    </div>
+  </main>
+  <footer>HTML Demo &mdash; Web Development ePortfolio</footer>
+</body>
+</html>

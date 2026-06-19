@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Dev ePortfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <nav class="nav" id="siteNav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#">ePortfolio</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#demos">Demos</a></li>
+        <li><a href="#docs">Docs</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#demos">Demos</a>
+      <a href="#docs">Docs</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <p class="eyebrow">Web Development Module &mdash; 2026</p>
+      <h1 class="hero-title">A portfolio of<br><em>front-end craft.</em></h1>
+      <p class="hero-sub">Four hands-on projects exploring HTML, CSS, Bootstrap, and JavaScript &mdash; built from scratch for this module.</p>
+      <div class="hero-actions">
+        <a href="#demos" class="btn-solid">View demos</a>
+        <a href="#docs" class="btn-line">Read reports</a>
+      </div>
+    </div>
+    <div class="hero-decoration" aria-hidden="true">
+      <div class="deco-ring r1"></div>
+      <div class="deco-ring r2"></div>
+      <div class="deco-dot"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-label-col">
+        <span class="section-label">About this portfolio</span>
+      </div>
+      <div class="about-body">
+        <p class="about-lead">Each section of this portfolio represents a distinct web technology, demonstrated through a focused, working project.</p>
+        <p class="about-text">The work spans semantic markup, layout and visual design with CSS, responsive components with Bootstrap 5, and interactive JavaScript programming. Every demo is self-contained and fully functional in the browser.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-n">4</span><span class="stat-l">Live demos</span></div>
+          <div class="stat"><span class="stat-n">4</span><span class="stat-l">PDF reports</span></div>
+          <div class="stat"><span class="stat-n">1</span><span class="stat-l">Portfolio</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMOS -->
+  <section class="section section--tinted" id="demos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Projects</span>
+        <h2 class="section-title">Demo pages</h2>
+        <p class="section-sub">Click any card to open the live demo.</p>
+      </div>
+
+      <div class="demos-grid">
+
+        <a href="assets/html-demo/html-demo.html" target="_blank" class="demo-card" data-tech="HTML">
+          <div class="demo-card-top">
+            <span class="tech-tag html">HTML5</span>
+            <span class="demo-arrow">&#8599;</span>
+          </div>
+          <h3 class="demo-title">Registration Form</h3>
+          <p class="demo-desc">Semantic HTML5 form with fieldsets, accessible labels, and built-in browser validation.</p>
+          <div class="demo-index">01</div>
+        </a>
+
+        <a href="assets/css-demo/css-demo.html" target="_blank" class="demo-card" data-tech="CSS">
+          <div class="demo-card-top">
+            <span class="tech-tag css">CSS3</span>
+            <span class="demo-arrow">&#8599;</span>
+          </div>
+          <h3 class="demo-title">Product Cards</h3>
+          <p class="demo-desc">Flexbox grid with custom properties, gradient accents, and layered hover transitions.</p>
+          <div class="demo-index">02</div>
+        </a>
+
+        <a href="assets/bootstrap-demo/bootstrap-demo.html" target="_blank" class="demo-card" data-tech="Bootstrap">
+          <div class="demo-card-top">
+            <span class="tech-tag bs">Bootstrap 5</span>
+            <span class="demo-arrow">&#8599;</span>
+          </div>
+          <h3 class="demo-title">Team Profile</h3>
+          <p class="demo-desc">Responsive team page using Bootstrap's grid, navbar, cards, and utility classes.</p>
+          <div class="demo-index">03</div>
+        </a>
+
+        <a href="assets/javascript-demo/javascript-demo.html" target="_blank" class="demo-card demo-card--featured" data-tech="JavaScript">
+          <div class="demo-card-top">
+            <span class="tech-tag js">JavaScript</span>
+            <span class="feat-label">Featured</span>
+            <span class="demo-arrow">&#8599;</span>
+          </div>
+          <h3 class="demo-title">Interactive Calendar</h3>
+          <p class="demo-desc">A fully interactive monthly calendar with event creation, navigation, and live event list — built in vanilla JS.</p>
+          <div class="demo-index">04</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCS -->
+  <section class="section" id="docs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Documentation</span>
+        <h2 class="section-title">PDF reports</h2>
+        <p class="section-sub">Written reports for each topic covered in this portfolio.</p>
+      </div>
+      <div class="docs-list">
+        <a href="assets/docs/HTML.pdf" target="_blank" class="doc-row">
+          <div class="doc-num">01</div>
+          <div class="doc-info">
+            <strong>HTML</strong>
+            <span>Report &mdash; Semantic Markup &amp; Structure</span>
+          </div>
+          <div class="doc-icon">&#8599;</div>
+        </a>
+        <a href="assets/docs/CSS.pdf" target="_blank" class="doc-row">
+          <div class="doc-num">02</div>
+          <div class="doc-info">
+            <strong>CSS</strong>
+            <span>Report &mdash; Styling &amp; Layout</span>
+          </div>
+          <div class="doc-icon">&#8599;</div>
+        </a>
+        <a href="assets/docs/Bootstrap.pdf" target="_blank" class="doc-row">
+          <div class="doc-num">03</div>
+          <div class="doc-info">
+            <strong>Bootstrap</strong>
+            <span>Report &mdash; Responsive Frameworks</span>
+          </div>
+          <div class="doc-icon">&#8599;</div>
+        </a>
+        <a href="assets/docs/JavaScript.pdf" target="_blank" class="doc-row">
+          <div class="doc-num">04</div>
+          <div class="doc-info">
+            <strong>JavaScript</strong>
+            <span>Report &mdash; Interactivity &amp; DOM</span>
+          </div>
+          <div class="doc-icon">&#8599;</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">ePortfolio</span>
+      <span class="footer-note">&copy; 2026 &mdash; Web Development Module</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
